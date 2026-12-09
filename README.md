@@ -1,5 +1,9 @@
 # Pedro Scaramussa Londero
 
+## About me
+
+I am Pedro Londero, im 18 years old and I am in the last year of high school, my school has a high school with a certificate of training in IT, in this course I learn HTML, CSS, MYSQL, PHP, JAVA and BRMODELO. My dream is to have a remote job and earn enough money to have a quiet life. I want to be a software developer and in the future work with cloud development.
+
 ## Conect with me
 
 [![Meu Perfil DIO](https://img.shields.io/badge/Meu_Perfil_DIO-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.dio.me/users/pedroslondero6)
@@ -21,7 +25,5 @@
 ![Vscode](https://img.shields.io/badge/Vscode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 
-## About me
 
-I am Pedro Londero, im 18 years old and I am in the last year of high school, my school has a high school with a certificate of training in IT, in this course I learn HTML, CSS, MYSQL, PHP, JAVA and BRMODELO. My dream is to have a remote job and earn enough money to have a quiet life. I want to be a software developer and in the future work with cloud development.
 
